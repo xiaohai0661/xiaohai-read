@@ -1,0 +1,11 @@
+{
+  "version": "0.9.1",
+  "notes": "修复「解析软件包时出现问题(33)」：下载完先校验大小和文件头，坏包自动删掉并换备用地址重试，仍失败可一键改用浏览器下载；检查更新改为启动、回到前台、网络恢复、每 6 小时各查一次；清单支持备用地址。",
+  "size": "4.0 MB",
+  "apkSize": 4166716,
+  "pubDate": "2026-12-10",
+  "url": "https://4mbfbmqms6xmr.doubao.link/app/app_17kn55ddq9c",
+  "apk": "https://github.com/xiaohai0661/xiaohai-read/releases/latest/download/xiaohai-read.apk",
+  "apkMirror": "https://aka.doubaocdn.com/s/ZSrlyWbb5q",
+  "exe": "https://github.com/xiaohai0661/xiaohai-read/releases/latest/download/xiaohai-read-setup.exe"
+}
