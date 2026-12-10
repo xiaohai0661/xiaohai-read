@@ -1,11 +1,11 @@
 {
-  "version": "0.9.5",
-  "notes": "书源抓取兼容性大修：证书链不全的站自动用兼容模式（不再报 Trust anchor），只支持 http 的老站放行了明文访问（不再报 Cleartext not permitted），https 不通会自动换 http 重试；书源页新增「网络诊断」，逐个站点测试并生成可复制报告。",
+  "version": "0.9.6",
+  "notes": "阅读进度彻底落盘：每滚一屏就记下章节和章内位置，同时往安卓原生存储写一份，切后台/清后台/锁屏都会立刻保存一次；从书架点进去直接回到上次那一页，不再回到第一章。书源解析加通用兜底：规则抓不到目录时，自动把页面里「第X章」「1.」这类链接识别成章节；解析失败会直接说清是打不开、没目录还是需要换源。",
   "size": "4.0 MB",
-  "apkSize": 4183310,
+  "apkSize": 4185010,
   "pubDate": "2026-12-10",
   "url": "https://4mbfbmqms6xmr.doubao.link/app/app_17kn55ddq9c",
   "apk": "https://github.com/xiaohai0661/xiaohai-read/releases/latest/download/xiaohai-read.apk",
-  "apkMirror": "https://aka.doubaocdn.com/s/TpphS8uKT1",
+  "apkMirror": "https://aka.doubaocdn.com/s/1pP6aYWvVx",
   "exe": "https://github.com/xiaohai0661/xiaohai-read/releases/latest/download/xiaohai-read-setup.exe"
 }
