@@ -1,11 +1,11 @@
 {
-  "version": "0.9.2",
-  "notes": "顶栏瘦身且不再吸顶压下状态栏；阅读工作台按 P1 重排（章节名+进度条+上一章/下一章+工具行）；侧滑只返回上一级、首页不再退出；书架管理点书不再误删，只认左上角 ×；导入 TXT 自动识别 UTF-8/GBK/GB18030/UTF-16；排版设置可以记忆、设置页开排版不再跳进正文；上下滑动上一章/下一章都能顺滑进入；桌面端运行环境显示修正。",
+  "version": "0.9.3",
+  "notes": "检查更新按平台取包（安卓只下 apk、电脑只下 exe）；排版设置真正记住，清后台再进仍是你的字号行距；首页书签与阅读统计进页面即刷新；最近在读的「全部/连载中/已完结/本地导入/收藏」筛选可用；删掉的内置示例书重启不再回来；书架长按（或右键）可查看详情、改书名作者、收藏、标记完结、删除。",
   "size": "4.0 MB",
-  "apkSize": 4171135,
+  "apkSize": 4175601,
   "pubDate": "2026-12-10",
   "url": "https://4mbfbmqms6xmr.doubao.link/app/app_17kn55ddq9c",
   "apk": "https://github.com/xiaohai0661/xiaohai-read/releases/latest/download/xiaohai-read.apk",
-  "apkMirror": "https://aka.doubaocdn.com/s/lEVRYXuQNx",
+  "apkMirror": "https://aka.doubaocdn.com/s/iAVjzDYWYe",
   "exe": "https://github.com/xiaohai0661/xiaohai-read/releases/latest/download/xiaohai-read-setup.exe"
 }
