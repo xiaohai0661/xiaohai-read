@@ -1,11 +1,11 @@
 {
-  "version": "0.9.1",
-  "notes": "修复「解析软件包时出现问题(33)」：下载完先校验大小和文件头，坏包自动删掉并换备用地址重试，仍失败可一键改用浏览器下载；检查更新改为启动、回到前台、网络恢复、每 6 小时各查一次；清单支持备用地址。",
+  "version": "0.9.2",
+  "notes": "顶栏瘦身且不再吸顶压下状态栏；阅读工作台按 P1 重排（章节名+进度条+上一章/下一章+工具行）；侧滑只返回上一级、首页不再退出；书架管理点书不再误删，只认左上角 ×；导入 TXT 自动识别 UTF-8/GBK/GB18030/UTF-16；排版设置可以记忆、设置页开排版不再跳进正文；上下滑动上一章/下一章都能顺滑进入；桌面端运行环境显示修正。",
   "size": "4.0 MB",
-  "apkSize": 4166716,
+  "apkSize": 4171135,
   "pubDate": "2026-12-10",
   "url": "https://4mbfbmqms6xmr.doubao.link/app/app_17kn55ddq9c",
   "apk": "https://github.com/xiaohai0661/xiaohai-read/releases/latest/download/xiaohai-read.apk",
-  "apkMirror": "https://aka.doubaocdn.com/s/ZSrlyWbb5q",
+  "apkMirror": "https://aka.doubaocdn.com/s/lEVRYXuQNx",
   "exe": "https://github.com/xiaohai0661/xiaohai-read/releases/latest/download/xiaohai-read-setup.exe"
 }
