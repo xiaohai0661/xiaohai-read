@@ -1,11 +1,11 @@
 {
-  "version": "0.9.3",
-  "notes": "检查更新按平台取包（安卓只下 apk、电脑只下 exe）；排版设置真正记住，清后台再进仍是你的字号行距；首页书签与阅读统计进页面即刷新；最近在读的「全部/连载中/已完结/本地导入/收藏」筛选可用；删掉的内置示例书重启不再回来；书架长按（或右键）可查看详情、改书名作者、收藏、标记完结、删除。",
+  "version": "0.9.4",
+  "notes": "阅读位置连章内位置一起保存，清后台再进还是那一屏；首页「继续阅读」卡跟着真实进度刷新（书名/章节/百分比/剩余时间）；App 内抓网页改走系统网络栈，书源不再报“目标域未开放跨域”，搜索解析恢复正常。",
   "size": "4.0 MB",
-  "apkSize": 4175601,
+  "apkSize": 4180049,
   "pubDate": "2026-12-10",
   "url": "https://4mbfbmqms6xmr.doubao.link/app/app_17kn55ddq9c",
   "apk": "https://github.com/xiaohai0661/xiaohai-read/releases/latest/download/xiaohai-read.apk",
-  "apkMirror": "https://aka.doubaocdn.com/s/iAVjzDYWYe",
+  "apkMirror": "https://aka.doubaocdn.com/s/9cVAUdMitN",
   "exe": "https://github.com/xiaohai0661/xiaohai-read/releases/latest/download/xiaohai-read-setup.exe"
 }
