@@ -1,11 +1,11 @@
 {
-  "version": "0.9.6",
-  "notes": "阅读进度彻底落盘：每滚一屏就记下章节和章内位置，同时往安卓原生存储写一份，切后台/清后台/锁屏都会立刻保存一次；从书架点进去直接回到上次那一页，不再回到第一章。书源解析加通用兜底：规则抓不到目录时，自动把页面里「第X章」「1.」这类链接识别成章节；解析失败会直接说清是打不开、没目录还是需要换源。",
+  "version": "0.9.7",
+  "notes": "接入豆包 AI 诊断：自带方舟 API Key，选一个书源就能现场抓页面、把规则和报错一起交给模型，直接告诉你这源是停了、换域名了、规则失效、还是被反爬。Key 只存本机，不写进安装包。APK 与桌面版可用（原生通道免跨域）。",
   "size": "4.0 MB",
-  "apkSize": 4185010,
+  "apkSize": 4190968,
   "pubDate": "2026-12-10",
   "url": "https://4mbfbmqms6xmr.doubao.link/app/app_17kn55ddq9c",
   "apk": "https://github.com/xiaohai0661/xiaohai-read/releases/latest/download/xiaohai-read.apk",
-  "apkMirror": "https://aka.doubaocdn.com/s/1pP6aYWvVx",
+  "apkMirror": "https://aka.doubaocdn.com/s/rNCPJBqRoj",
   "exe": "https://github.com/xiaohai0661/xiaohai-read/releases/latest/download/xiaohai-read-setup.exe"
 }
