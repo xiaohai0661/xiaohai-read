@@ -1,11 +1,11 @@
 {
-  "version": "0.9.14",
-  "notes": "目录清洗：剔除站点塞在目录里的首页/书库/翻页/推荐链接，章节不再杂糅其它书；一键检测改为分步报告（规则完整性/搜索页/目录/正文，含 URL、字节数、耗时、失败原因），可一键复制日志；删除解析内核面板；阅读统计刷新有动画和更新时间；关于页显示版本与作者 xiaohai。",
+  "version": "0.9.15",
+  "notes": "搜索打开的书不再自动进书架，改为手动点「加入书架」；详情页返回回到搜索页原位置；解析出的章节落盘缓存，退出或清后台后目录还在；搜索提速（并发 12、详情补全上限 24）；今日推荐优先推书架可读书目并显示更新日期；排版方案（含自定义）随设置一起保存；导入去重更严、结果里显示可搜索源数量。",
   "size": "4.0 MB",
-  "apkSize": 4208138,
+  "apkSize": 4208789,
   "pubDate": "2026-12-11",
   "url": "https://4mbfbmqms6xmr.doubao.link/app/app_17kn55ddq9c",
   "apk": "https://github.com/xiaohai0661/xiaohai-read/releases/latest/download/xiaohai-read.apk",
-  "apkMirror": "https://aka.doubaocdn.com/s/iTh4klTtsF",
+  "apkMirror": "https://github.com/xiaohai0661/xiaohai-read/releases/latest/download/xiaohai-read.apk",
   "exe": "https://github.com/xiaohai0661/xiaohai-read/releases/latest/download/xiaohai-read-setup.exe"
 }
