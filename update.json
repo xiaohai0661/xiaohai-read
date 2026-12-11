@@ -1,11 +1,11 @@
 {
-  "version": "0.9.13",
-  "notes": "搜索覆盖全部在线书源，并发 12 路；搜索卡片阶段自动补封面与最新章节；修复 Legado 链接尾部请求选项导致的正文 0 段；书源页删除网络诊断和 AI 诊断；自动修复处理全部源；支持 JSON 模板规则。",
+  "version": "0.9.14",
+  "notes": "目录清洗：剔除站点塞在目录里的首页/书库/翻页/推荐链接，章节不再杂糅其它书；一键检测改为分步报告（规则完整性/搜索页/目录/正文，含 URL、字节数、耗时、失败原因），可一键复制日志；删除解析内核面板；阅读统计刷新有动画和更新时间；关于页显示版本与作者 xiaohai。",
   "size": "4.0 MB",
-  "apkSize": 4202901,
+  "apkSize": 4208138,
   "pubDate": "2026-12-11",
   "url": "https://4mbfbmqms6xmr.doubao.link/app/app_17kn55ddq9c",
   "apk": "https://github.com/xiaohai0661/xiaohai-read/releases/latest/download/xiaohai-read.apk",
-  "apkMirror": "https://aka.doubaocdn.com/s/7NTJW5OlP8",
+  "apkMirror": "https://aka.doubaocdn.com/s/iTh4klTtsF",
   "exe": "https://github.com/xiaohai0661/xiaohai-read/releases/latest/download/xiaohai-read-setup.exe"
 }
