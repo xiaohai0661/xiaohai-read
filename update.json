@@ -1,11 +1,11 @@
 {
-  "version": "0.9.12",
-  "notes": "搜索即解析：搜到哪本，点开就用那本书的来源自动抓详情和目录，直接能读，不用再点解析。书源列表去掉每行的检测/选用按钮，导入后自动后台校验全部书源；单次导入上限提到 600 个。",
+  "version": "0.9.13",
+  "notes": "搜索覆盖全部在线书源，并发 12 路；搜索卡片阶段自动补封面与最新章节；修复 Legado 链接尾部请求选项导致的正文 0 段；书源页删除网络诊断和 AI 诊断；自动修复处理全部源；支持 JSON 模板规则。",
   "size": "4.0 MB",
-  "apkSize": 4201713,
+  "apkSize": 4202901,
   "pubDate": "2026-12-11",
   "url": "https://4mbfbmqms6xmr.doubao.link/app/app_17kn55ddq9c",
   "apk": "https://github.com/xiaohai0661/xiaohai-read/releases/latest/download/xiaohai-read.apk",
-  "apkMirror": "https://aka.doubaocdn.com/s/r1dIJGkIwB",
+  "apkMirror": "https://aka.doubaocdn.com/s/7NTJW5OlP8",
   "exe": "https://github.com/xiaohai0661/xiaohai-read/releases/latest/download/xiaohai-read-setup.exe"
 }
