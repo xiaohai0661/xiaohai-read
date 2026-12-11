@@ -1,11 +1,11 @@
 {
-  "version": "0.9.8",
-  "notes": "书源现在能搜全站、读任意一本：新增「自动修复」，一键跟随站点换域名（认页面里的“最新网址”和全站链接），并自动探测站内搜索入口；搜索结果点开就直接用该源解析目录、加书架开读，不再只能贴单本作品页。目录抓不到时用通用兜底识别章节。",
+  "version": "0.9.10",
+  "notes": "书源规则兼容补齐（搜索点索引、目录去前缀、og 详情、正文 textNodes 与替换规则），修了属性选择器被当下标、href 裸属性不生效两个老 Bug；搜索页改成在全部书源里 6 路并发搜，命中去重并按书名相关度排序；一键检测并发提到 8 路、自动修复 6 路且修完立即复测；全站按钮与卡片加了按下回弹动效。",
   "size": "4.0 MB",
-  "apkSize": 4194781,
+  "apkSize": 4196904,
   "pubDate": "2026-12-11",
   "url": "https://4mbfbmqms6xmr.doubao.link/app/app_17kn55ddq9c",
   "apk": "https://github.com/xiaohai0661/xiaohai-read/releases/latest/download/xiaohai-read.apk",
-  "apkMirror": "https://aka.doubaocdn.com/s/Y0r66aLVoV",
+  "apkMirror": "https://aka.doubaocdn.com/s/WFG53wVBVN",
   "exe": "https://github.com/xiaohai0661/xiaohai-read/releases/latest/download/xiaohai-read-setup.exe"
 }
