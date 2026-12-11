@@ -1,11 +1,11 @@
 {
-  "version": "0.9.11",
-  "notes": "书源引擎大修：支持 POST 接口搜索（73 个源）、{{page}} 分页、JSON 接口书源（$.data.* 直接出结果）、!N 排除索引与 || 备选链（七七读书这类源现在能搜能读）；JS 规则源不再整源丢弃，改用 og 详情 + 章节链接 + 正文容器兜底；点按去掉了安卓默认蓝框，改成轻压回弹动效。",
+  "version": "0.9.12",
+  "notes": "搜索即解析：搜到哪本，点开就用那本书的来源自动抓详情和目录，直接能读，不用再点解析。书源列表去掉每行的检测/选用按钮，导入后自动后台校验全部书源；单次导入上限提到 600 个。",
   "size": "4.0 MB",
-  "apkSize": 4201057,
+  "apkSize": 4201713,
   "pubDate": "2026-12-11",
   "url": "https://4mbfbmqms6xmr.doubao.link/app/app_17kn55ddq9c",
   "apk": "https://github.com/xiaohai0661/xiaohai-read/releases/latest/download/xiaohai-read.apk",
-  "apkMirror": "https://aka.doubaocdn.com/s/VJ50pU5hks",
+  "apkMirror": "https://aka.doubaocdn.com/s/r1dIJGkIwB",
   "exe": "https://github.com/xiaohai0661/xiaohai-read/releases/latest/download/xiaohai-read-setup.exe"
 }
