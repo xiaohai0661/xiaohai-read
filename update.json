@@ -1,11 +1,11 @@
 {
-  "version": "0.9.7",
-  "notes": "接入豆包 AI 诊断：自带方舟 API Key，选一个书源就能现场抓页面、把规则和报错一起交给模型，直接告诉你这源是停了、换域名了、规则失效、还是被反爬。Key 只存本机，不写进安装包。APK 与桌面版可用（原生通道免跨域）。",
+  "version": "0.9.8",
+  "notes": "书源现在能搜全站、读任意一本：新增「自动修复」，一键跟随站点换域名（认页面里的“最新网址”和全站链接），并自动探测站内搜索入口；搜索结果点开就直接用该源解析目录、加书架开读，不再只能贴单本作品页。目录抓不到时用通用兜底识别章节。",
   "size": "4.0 MB",
-  "apkSize": 4190968,
-  "pubDate": "2026-12-10",
+  "apkSize": 4194781,
+  "pubDate": "2026-12-11",
   "url": "https://4mbfbmqms6xmr.doubao.link/app/app_17kn55ddq9c",
   "apk": "https://github.com/xiaohai0661/xiaohai-read/releases/latest/download/xiaohai-read.apk",
-  "apkMirror": "https://aka.doubaocdn.com/s/rNCPJBqRoj",
+  "apkMirror": "https://aka.doubaocdn.com/s/Y0r66aLVoV",
   "exe": "https://github.com/xiaohai0661/xiaohai-read/releases/latest/download/xiaohai-read-setup.exe"
 }
