@@ -1,9 +1,9 @@
 {
-  "version": "1.0.2",
-  "notes": "1.0.2 内测版：新增章节连贯滚动，上一章/下一章首尾相接、可平滑回看，不再整页刷新跳变；正文默认居中并可切换左对齐/两端对齐，章节标题对齐跟随设置；阅读页与排版面板右侧滚动条隐藏，排版滑条等控件完整保留；图标统一为「奶油摊书」圆角方（微信同款），安卓自适应图标与 Windows 安装包均无白边；设置页/关于页头图整幅自适应，关于页滚动不穿透。",
+  "version": "1.0.3",
+  "notes": "1.0.3 内测版：修复「检查更新」在国内网络下检测不到新版本的问题——更新清单改为 jsDelivr CDN、GitHub、GitHub API 三个来源依次重试，任一可用即可；原生请求加超时，不再卡住。版本包含 1.0.2 的全部改进：章节连贯滚动、正文默认居中、标题对齐跟随设置、滚动条隐藏、奶油摊书圆角方图标。",
   "size": "5.0 MB",
-  "apkSize": 5237347,
-  "exeSize": 82266178,
+  "apkSize": 5237983,
+  "exeSize": 82266624,
   "pubDate": "2026-12-12",
   "url": "https://4mbfbmqms6xmr.doubao.link/app/app_17kn55ddq9c",
   "apk": "https://github.com/xiaohai0661/xiaohai-read/releases/latest/download/xiaohai-read.apk",
