@@ -1,8 +1,8 @@
 {
   "version": "1.0.1",
-  "notes": "1.0.1 内测版：设置页 / 关于页头图改为按屏幕完整显示（不再裁切，手机竖屏自动适配）；底部导航栏避让手机系统导航栏，点击更稳；关于页滚动不再穿透到设置页；安卓安装包图标修正为「奶油摊书」自适应图标；排版细节微调。",
-  "size": "4.8 MB",
-  "apkSize": 5069417,
+  "notes": "1.0.1 内测版：应用图标改为「奶油摊书」圆角方（微信同款形状），安卓自适应图标与 Windows 安装包图标都不再有白边；设置页 / 关于页头图改为整幅横幅，按屏幕宽度自适应、不裁切；底部导航与状态栏避让手机系统栏；关于页滚动不再穿透背景。",
+  "size": "5.1 MB",
+  "apkSize": 5350211,
   "pubDate": "2026-12-12",
   "url": "https://4mbfbmqms6xmr.doubao.link/app/app_17kn55ddq9c",
   "apk": "https://github.com/xiaohai0661/xiaohai-read/releases/latest/download/xiaohai-read.apk",
