@@ -1,11 +1,11 @@
 {
-  "version": "0.9.18",
-  "notes": "阅读工作台重做：亮度（跟随系统）/ 字号 A−A+ / 字体（宋黑楷仿宋 Crimson Inter 系统 + 字体管理）/ 行距四档 + 细调 / 段间距 / 首行缩进 / 无图模式 / 页边距上下左右四向 / 五套主题（墨境·墨水屏·森林·深夜·纸上，长按自定义）/ 屏幕方向 / 文字可选择 / 繁简 / 翻页与细节，改完即存，退出或清后台不回默认。修复：详情页解析完成后书源名不再消失、一直可点开源站；目录顺序按章节号去重升序（最新章节预览 + 正文全量混排不再错乱）；只有 12 条预览时自动跟进全量目录；简介字面 \\n 转换行并清掉网站广告；简介选择器增加通用兜底。",
+  "version": "0.9.19",
+  "notes": "主题恢复月白/纸白/暖黄/夜间，只新增「墨水屏」；搜索阅读不再自动进书架，点「加入书架」才入库；书架书把书源一起落盘，重启或换书阅读不再报「没有可用的章节来源」，老存档按 sourceId 自动找回；目录一页 20 章的站点会顺着「下一页」翻完整本；近期在看/今日推荐按最近阅读排序并自动补封面；字号 12–30px；字体管理支持从文件夹导入 .ttf/.otf/.ttc，自动记住。",
   "size": "4.0 MB",
-  "apkSize": 4220666,
+  "apkSize": 4226190,
   "pubDate": "2026-12-12",
   "url": "https://4mbfbmqms6xmr.doubao.link/app/app_17kn55ddq9c",
   "apk": "https://github.com/xiaohai0661/xiaohai-read/releases/latest/download/xiaohai-read.apk",
-  "apkMirror": "https://aka.doubaocdn.com/s/iteSNj2yFa",
+  "apkMirror": "https://github.com/xiaohai0661/xiaohai-read/releases/latest/download/xiaohai-read.apk",
   "exe": "https://github.com/xiaohai0661/xiaohai-read/releases/latest/download/xiaohai-read-setup.exe"
 }
