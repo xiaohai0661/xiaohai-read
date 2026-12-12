@@ -1,11 +1,11 @@
 {
-  "version": "0.9.17",
-  "notes": "书源页去掉分组，只保留数量统计；新增「按名称 / 域名搜索已导入书源」；搜索结果点开挑好书源进详情后，点标题下的书源名可直接用浏览器打开该源站主页；搜索改为边搜边出结果（18 路并发 + 顶部进度条 + 卡片淡入），不用等全部源跑完。",
+  "version": "0.9.18",
+  "notes": "阅读工作台重做：亮度（跟随系统）/ 字号 A−A+ / 字体（宋黑楷仿宋 Crimson Inter 系统 + 字体管理）/ 行距四档 + 细调 / 段间距 / 首行缩进 / 无图模式 / 页边距上下左右四向 / 五套主题（墨境·墨水屏·森林·深夜·纸上，长按自定义）/ 屏幕方向 / 文字可选择 / 繁简 / 翻页与细节，改完即存，退出或清后台不回默认。修复：详情页解析完成后书源名不再消失、一直可点开源站；目录顺序按章节号去重升序（最新章节预览 + 正文全量混排不再错乱）；只有 12 条预览时自动跟进全量目录；简介字面 \\n 转换行并清掉网站广告；简介选择器增加通用兜底。",
   "size": "4.0 MB",
-  "apkSize": 4213187,
+  "apkSize": 4220666,
   "pubDate": "2026-12-12",
   "url": "https://4mbfbmqms6xmr.doubao.link/app/app_17kn55ddq9c",
   "apk": "https://github.com/xiaohai0661/xiaohai-read/releases/latest/download/xiaohai-read.apk",
-  "apkMirror": "https://aka.doubaocdn.com/s/OIzEbIwbgW",
+  "apkMirror": "https://aka.doubaocdn.com/s/iteSNj2yFa",
   "exe": "https://github.com/xiaohai0661/xiaohai-read/releases/latest/download/xiaohai-read-setup.exe"
 }
