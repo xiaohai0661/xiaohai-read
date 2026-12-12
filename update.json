@@ -1,11 +1,11 @@
 {
-  "version": "0.9.16",
-  "notes": "同名书不再合并掉来源：一张卡片显示「N 源可选」，点开可以挑书源打开；搜索只要地址可用就参与（不再要求列表规则），失败的源自动重试一次；新增「复制搜索日志」，能看到每个源命中几条、卡在哪一步；目录抓取继续清洗导航/推荐链接，避免章节杂糅。",
+  "version": "0.9.17",
+  "notes": "书源页去掉分组，只保留数量统计；新增「按名称 / 域名搜索已导入书源」；搜索结果点开挑好书源进详情后，点标题下的书源名可直接用浏览器打开该源站主页；搜索改为边搜边出结果（18 路并发 + 顶部进度条 + 卡片淡入），不用等全部源跑完。",
   "size": "4.0 MB",
-  "apkSize": 4210738,
-  "pubDate": "2026-12-11",
+  "apkSize": 4213187,
+  "pubDate": "2026-12-12",
   "url": "https://4mbfbmqms6xmr.doubao.link/app/app_17kn55ddq9c",
   "apk": "https://github.com/xiaohai0661/xiaohai-read/releases/latest/download/xiaohai-read.apk",
-  "apkMirror": "https://aka.doubaocdn.com/s/tPWt2y6UxO",
+  "apkMirror": "https://aka.doubaocdn.com/s/OIzEbIwbgW",
   "exe": "https://github.com/xiaohai0661/xiaohai-read/releases/latest/download/xiaohai-read-setup.exe"
 }
