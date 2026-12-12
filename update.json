@@ -1,9 +1,9 @@
 {
   "version": "1.0.3",
   "notes": "1.0.3 内测版：修复「检查更新」在国内网络下检测不到新版本的问题——更新清单改为 jsDelivr CDN、GitHub、GitHub API 三个来源依次重试，任一可用即可；原生请求加超时，不再卡住。版本包含 1.0.2 的全部改进：章节连贯滚动、正文默认居中、标题对齐跟随设置、滚动条隐藏、奶油摊书圆角方图标。",
-  "size": "5.0 MB",
-  "apkSize": 5237983,
-  "exeSize": 82266624,
+  "size": "5.3 MB",
+  "apkSize": 5603159,
+  "exeSize": 82266519,
   "pubDate": "2026-12-12",
   "url": "https://4mbfbmqms6xmr.doubao.link/app/app_17kn55ddq9c",
   "apk": "https://github.com/xiaohai0661/xiaohai-read/releases/latest/download/xiaohai-read.apk",
