@@ -1,13 +1,13 @@
 {
-  "version": "1.1.5",
-  "notes": "1.1.5：PC 端集中修复第二轮反馈。关于等弹窗改实底玻璃、不再透明割裂；安装包发现页不再被预览示例接管，直接抓真实书源；窗口改为无边框自绘标题条，顶部与 UI 连成一体，最小化/最大化/关闭按钮重新配色，标题统一为 Xiaohai Read；搜索页封面恢复显示，搜索↔书源切换卡顿大幅优化；浅色纸下番茄段评文字加深可读；书架更新提示数量修正、文案精简；发现页空态与书源页副标题去掉冗余说明。手机端版本号同步升至 1.1.5，界面保持原手机版。",
+  "version": "1.1.4",
+  "notes": "1.1.4：PC 端「冷调液态玻璃」修复版。关于等弹窗改实底玻璃、不再透明割裂；安装包发现页不再被预览示例接管，直接抓真实书源；窗口改为无边框自绘标题条，顶部与 UI 连成一体，最小化/最大化/关闭重新配色，标题统一为 Xiaohai Read；搜索页封面恢复显示，搜索↔书源切换卡顿大幅优化；浅色纸下番茄段评文字加深可读；书架更新提示数量修正、文案精简；发现页空态与书源页副标题去掉冗余说明；弹层实底化、侧栏标题不重叠、导航按钮去白边、界面圆角调节恢复生效。手机端保持原手机界面，同步修复并升级至 1.1.4 修复版。",
   "size": "3.92 MB",
-  "apkSize": 4105492,
-  "exeSize": 82354195,
+  "apkSize": 4105486,
+  "exeSize": 82354314,
   "pubDate": "2026-12-20",
   "url": "https://4mbfbmqms6xmr.doubao.link/app/app_17kn55ddq9c",
-  "apk": "https://aka.doubaocdn.com/s/ErIAVi6YML",
+  "apk": "https://github.com/xiaohai0661/xiaohai-read/releases/latest/download/xiaohai-read.apk",
   "apkMirror": "https://github.com/xiaohai0661/xiaohai-read/releases/latest/download/xiaohai-read.apk",
-  "exe": "https://aka.doubaocdn.com/s/HWV4W2COwP",
+  "exe": "https://github.com/xiaohai0661/xiaohai-read/releases/latest/download/xiaohai-read-setup.exe",
   "exeMirror": "https://github.com/xiaohai0661/xiaohai-read/releases/latest/download/xiaohai-read-setup.exe"
 }
