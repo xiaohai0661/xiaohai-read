@@ -1,8 +1,8 @@
 {
-  "version": "1.1.11",
+  "version": "1.1.10",
   "notes": "1. 修复 PC 端窗口最大化后没有「向下还原」按钮：无边框透明窗口不再依赖系统 isMaximized/unmaximize，改为自维护状态并校准窗口尺寸；2. 修复 PC 端无法进入全屏模式：全屏状态改为自行维护并兜底铺满，Esc/退出按钮都能可靠退出并恢复原窗口大小；3. 修复分类浏览旧书源不生效：旧存档缺少发现分类规则时给出明确提示和「重新导入书源·补全分类」入口，重新导入会把 exploreUrl/ruleExplore 合并进已有书源（不重复新增）、导入后自动关闭面板并立即刷新分类列表；4. 网页版分类浏览补充跨域和抓取失败原因提示；5. 完整保留此前随机翻书、分类按书源与类型筛选、夜间阅读区对比度、关于弹窗正式版、书源导入持久化等全部修复。",
   "size": "4 MB",
-  "apkSize": 4141919,
+  "apkSize": 4141913,
   "pubDate": "2026-12-28",
   "url": "https://4mbfbmqms6xmr.doubao.link/app/app_17kn55ddq9c",
   "apk": "https://github.com/xiaohai0661/xiaohai-read/releases/latest/download/xiaohai-read.apk",
