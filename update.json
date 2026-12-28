@@ -1,10 +1,12 @@
 {
-  "version": "1.1.10",
-  "notes": "1. 修复 PC 端窗口最大化后没有「向下还原」按钮：无边框透明窗口不再依赖系统 isMaximized/unmaximize，改为自维护状态并校准窗口尺寸；2. 修复 PC 端无法进入全屏模式：全屏状态改为自行维护并兜底铺满，Esc/退出按钮都能可靠退出并恢复原窗口大小；3. 修复分类浏览旧书源不生效：旧存档缺少发现分类规则时给出明确提示和「重新导入书源·补全分类」入口，重新导入会把 exploreUrl/ruleExplore 合并进已有书源（不重复新增）、导入后自动关闭面板并立即刷新分类列表；4. 网页版分类浏览补充跨域和抓取失败原因提示；5. 完整保留此前随机翻书、分类按书源与类型筛选、夜间阅读区对比度、关于弹窗正式版、书源导入持久化等全部修复。",
+  "version": "1.2.0",
+  "notes": "1. 阅读体验优化：取消全屏状态下多余的 ESC 提示按钮，退出全屏后返回阅读区；夜间模式按钮随日间/夜间切换太阳、月亮图标及对应文字；目录重新加入贴合界面圆角的上下滑条，滑动时显示、静止时隐藏；边读边抓优化为直接抓取全目录并加快解析速度，通用解析套用后即时生效，无需重启。\n2. 发现页优化：书源解析状态与启用/删除实时联动，只展示当前启用书源；每次推荐 30 本，滑到底部提示继续加载，可持续每次追加 30 本；大幅优化发现页解析与封面加载速度。\n3. 新增启动更新公告：打开 App 自动弹出新版本通知，展示当前版本、最新版本、更新内容、安装包大小与 QQ 交流群 1137569453，支持复制群号或点击加入群聊。\n4. 新增内置下载安装：PC 端在弹窗内直接下载 EXE、显示实时进度并校验安装包后自动启动安装程序；安卓端内置下载 APK、校验通过后自动拉起系统安装器。\n5. 手机端下载进度增强：弹窗内实时显示下载百分比与已下载/总大小，未知总大小时显示已下载大小，下载完成自动切换到 100% 并提示正在打开系统安装器。\n6. 修复更新弹窗进度区域被样式隐藏导致看不到进度、下载完成状态不刷新的问题，并保留备用下载地址重试与错误提示。",
   "size": "4 MB",
-  "apkSize": 4141913,
+  "apkSize": 4153376,
   "pubDate": "2026-12-28",
   "url": "https://4mbfbmqms6xmr.doubao.link/app/app_17kn55ddq9c",
   "apk": "https://github.com/xiaohai0661/xiaohai-read/releases/latest/download/xiaohai-read.apk",
-  "exe": "https://github.com/xiaohai0661/xiaohai-read/releases/latest/download/xiaohai-read-setup.exe"
+  "exe": "https://github.com/xiaohai0661/xiaohai-read/releases/latest/download/xiaohai-read-setup.exe",
+  "qqGroup": "1137569453",
+  "qqLink": "https://qun.qq.com/universal-share/share?ac=1&authKey=%2FJqcNcDodJYGT%2BqZaHIldj4ml3HbsUpSlpEjx0Vow9DEVpcVdrJOShppLnoXH9V7&busi_data=eyJncm91cENvZGUiOiIxMTM3NTY5NDUzIiwidG9rZW4iOiJZV2laUmF6L21rekxzZHVGSWVLYlE4MnZrQjRkT3dyMDduSWVjcWZ6S2ZZM3JoY2VReGM2V3ExWlh4WmNvbWY3IiwidWluIjoiMjk2ODI2NzQ1OSJ9&data=Cw_QUmQQJ1-21KOcpGLimxqbtyO41dj2CNOxF9uHVzkSZzGSkRBKZA9HJ0EO3l99SCQI9kxzrqqeuO-l7ChjFw&svctype=4&tempid=h5_group_info"
 }
