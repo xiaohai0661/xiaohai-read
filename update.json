@@ -1,13 +1,10 @@
 {
-  "version": "1.1.9",
-  "notes": "1.1.9：双端修复书源目录分页乱序与预览头混排：分页目录不再整页倒转，合并后统一去重、校正顺序，旧缓存错序目录自动修复；修复 legParse 把 @a/@dd/@li 当属性导致规则失效；修复纯 JS nextContentUrl 规则返回值被吞、部分章节只显示一半正文，双页正文完整合并；修复部分章节内容重复；优化阅读上下滑动锚点定位，彻底避免往下滑被拉回之前位置；发现页封面压缩代理+首屏优先加载提速，随机推荐改为多书源混排、番茄不再刷屏；双端新增发现页「分类浏览」模式，可读取已启用书源的分类并切换浏览；修复设置页关于选项版本号不随版本更新，统一由 APP_VER 实时同步。",
-  "size": "4.0 MB",
-  "apkSize": 4132170,
-  "exeSize": 82989138,
-  "pubDate": "2026-12-26",
+  "version": "1.1.10",
+  "notes": "1. 修复 PC 端窗口最大化后没有「向下还原」的问题：最大化后按钮提示与图标切换为「向下还原」，支持点击按钮或双击标题栏切换。\n2. 分类浏览改为完全手动点击：进入后不自动选书源/类型、不自动请求；先点击书源，再点击小说类型后才加载书籍（PC 与手机端同步）。\n3. 修复桌面端全屏阅读退不出来：新增常显「退出全屏」按钮、Esc 退出、鼠标移到上下边缘呼出工具栏，系统退出全屏时页面自动同步恢复。\n4. PC 安装包强制校验冷调液态玻璃界面并修复 1.1.9 旧界面安装包问题；手机端同步分类浏览手动选择修复。",
+  "size": "3.9 MB",
+  "apkSize": 4140515,
+  "pubDate": "2026-12-28",
   "url": "https://4mbfbmqms6xmr.doubao.link/app/app_17kn55ddq9c",
   "apk": "https://github.com/xiaohai0661/xiaohai-read/releases/latest/download/xiaohai-read.apk",
-  "apkMirror": "https://github.com/xiaohai0661/xiaohai-read/releases/latest/download/xiaohai-read.apk",
-  "exe": "https://github.com/xiaohai0661/xiaohai-read/releases/latest/download/xiaohai-read-setup.exe",
-  "exeMirror": "https://github.com/xiaohai0661/xiaohai-read/releases/latest/download/xiaohai-read-setup.exe"
+  "exe": "https://github.com/xiaohai0661/xiaohai-read/releases/latest/download/xiaohai-read-setup.exe"
 }
