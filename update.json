@@ -1,12 +1,13 @@
 {
-  "version": "1.2.1",
-  "notes": "1. 搜索与书源：修复 GBK 老站搜索关键字编码导致搜不到、@js 搜索地址与 POST 规格解析、搜索池错误过滤 JS 源；搜索结果增加相关度与链接校验，过滤无关书单；书源检测与搜索共用请求逻辑，支持 @js 源实际探测。\n2. 书源制作器 v1.10：新增第⑥步「分类」，支持连续录制多个分类页并自动识别书籍列表，导出 enabledExplore、exploreUrl、ruleExplore；修复同标签嵌套卡片被重复识别的问题。\n3. 阅读体验：新增「人物对话高亮」开关与强度调节，自动识别引号对白并适配浅色、夜间、墨水屏主题；修复排版面板滑块标签换行。",
+  "version": "1.2.2",
+  "notes": "1. 修复搜索无结果时把“搜索结果/章节列表”误当书打开的问题（PC/手机/网页） 2. 支持直接导入书源制作器导出的 JSON 3. 导入的番茄小说源自动改走内置番茄通道，解决搜到书但取不到正文；依赖 Legado JS 插件的源自动停用并说明原因 4. 书源制作器 v1.11：修复龙腾小说网短篇目录识别、作者/分类字段、章节误当书、外部劫持跳转提示",
   "size": "15.4 MB",
-  "apkSize": 16183490,
+  "apkSize": 16185914,
   "pubDate": "2026-12-30",
   "url": "https://4mbfbmqms6xmr.doubao.link/app/app_17kn55ddq9c",
   "apk": "https://github.com/xiaohai0661/xiaohai-read/releases/latest/download/xiaohai-read.apk",
   "exe": "https://github.com/xiaohai0661/xiaohai-read/releases/latest/download/xiaohai-read-setup.exe",
+  "srctool": "https://github.com/xiaohai0661/xiaohai-read/releases/latest/download/xiaohai-srctool.apk",
   "qqGroup": "1137569453",
   "qqLink": "https://qun.qq.com/universal-share/share?ac=1&authKey=%2FJqcNcDodJYGT%2BqZaHIldj4ml3HbsUpSlpEjx0Vow9DEVpcVdrJOShppLnoXH9V7&busi_data=eyJncm91cENvZGUiOiIxMTM3NTY5NDUzIiwidG9rZW4iOiJZV2laUmF6L21rekxzZHVGSWVLYlE4MnZrQjRkT3dyMDduSWVjcWZ6S2ZZM3JoY2VReGM2V3ExWlh4WmNvbWY3IiwidWluIjoiMjk2ODI2NzQ1OSJ9&data=Cw_QUmQQJ1-21KOcpGLimxqbtyO41dj2CNOxF9uHVzkSZzGSkRBKZA9HJ0EO3l99SCQI9kxzrqqeuO-l7ChjFw&svctype=4&tempid=h5_group_info"
 }
