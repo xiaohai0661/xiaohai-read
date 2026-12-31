@@ -1,8 +1,8 @@
 {
   "version": "1.2.1",
-  "notes": "1. 新增通用 Legado JS 兼容层：支持 jsLib / <js> / @js: / java.* / Packages.* / CryptoJS / java.ajax 同步网络桥，12.28 内含 JS 的书源可在双端直接搜索、详情、目录、正文；兼容修复 JS 书源 Base64 转义斜杠、replaceAll 非全局正则、JSON 模板与 JS 目录规则等解析问题 2. 发现页支持 JS 分类（exploreUrl / @js:）解析与分类翻页，修复 JS 书源分类浏览 3. 搜索/详情/目录/正文全链路适配 12.28 书源规则，提升直通率 4. 书源制作器 v1.0.0 同步支持说明：导出书源可用于小海阅读 1.2.1+ 通用 JS 兼容层 5. PC/安卓/网页版同步更新至 1.2.1；双端已模拟真实流程自检：导入书源、搜索、发现页分类、详情、目录、正文阅读 6. 聚合书源兼容性增强：JSONPath 支持 || 回退与字段过滤；JS bookList 支持数组/对象结果；规则支持换行串联与 JS 返回 @js: 链式执行；Java 兼容层补齐 MessageDigest、System、URL、ZipInputStream，修复笔趣阁693、番茄系列、书旗等聚合源搜索结果解析 7. 修复手机端反馈的交互卡顿与番茄·分类小说详情/目录失败：支持书源 URL 附带请求头元数据、详情/目录 JSON 响应解析与 init/JSONPath 规则、{{java.*}} 模板、晋江 @put 规则；java.ajax 支持合并 URL+POST 选项，书源变量缓存与 JS 编译复用，减少番茄设备注册重复请求；PC 端降低背景模糊开销",
+  "notes": "1. 新增通用 Legado JS 兼容层：支持 jsLib / <js> / @js: / java.* / Packages.* / CryptoJS / java.ajax 同步网络桥，12.28 内含 JS 的书源可在双端直接搜索、详情、目录、正文；兼容修复 JS 书源 Base64 转义斜杠、replaceAll 非全局正则、JSON 模板与 JS 目录规则等解析问题 2. 发现页支持 JS 分类（exploreUrl / @js:）解析与分类翻页，修复 JS 书源分类浏览 3. 搜索/详情/目录/正文全链路适配 12.28 书源规则，提升直通率 4. 书源制作器 v1.0.0 同步支持说明：导出书源可用于小海阅读 1.2.1+ 通用 JS 兼容层 5. PC/安卓/网页版同步更新至 1.2.1；双端已模拟真实流程自检：导入书源、搜索、发现页分类、详情、目录、正文阅读 6. 聚合书源兼容性增强：JSONPath 支持 || 回退与字段过滤；JS bookList 支持数组/对象结果；规则支持换行串联与 JS 返回 @js: 链式执行；Java 兼容层补齐 MessageDigest、System、URL、ZipInputStream，修复笔趣阁693、番茄系列、书旗等聚合源搜索结果解析 7. 修复手机端反馈的交互卡顿与番茄·分类小说详情/目录失败：支持书源 URL 附带请求头元数据、详情/目录 JSON 响应解析与 init/JSONPath 规则、{{java.*}} 模板、晋江 @put 规则；java.ajax 支持合并 URL+POST 选项，书源变量缓存与 JS 编译复用，减少番茄设备注册重复请求；PC 端降低背景模糊开销 8. 修复正文取不到：JS 正文规则补齐 chapter.url/book.bookUrl/baseUrl/source 上下文并支持无需抓占位页直接执行，修复番茄等书源“无法解析章节ID”；修复书源 header 支持 @js/变量对象/单引号对象并对非法请求头与中文值净化；搜索优化为解析排队让出主线程、结果增量渲染与分片渲染，保持原界面参数不变",
   "size": "15.5 MB",
-  "apkSize": 16223532,
+  "apkSize": 16224542,
   "pubDate": "2026-12-31",
   "url": "https://4mbfbmqms6xmr.doubao.link/app/app_17kn55ddq9c",
   "apk": "https://github.com/xiaohai0661/xiaohai-read/releases/latest/download/xiaohai-read.apk",
