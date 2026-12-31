@@ -1,9 +1,9 @@
 {
   "version": "1.2.2",
-  "notes": "1. 手机端启动、搜索体验优化，修复搜索卡顿与同名书旧缓存串入\n2. 书源制作器 v1.0.1：支持按网站自动生成分类规则，完善 ixdzs8.com 全链路\n3. 通用 Legado 解析增强，修复检测日志中一批不适配书源\n4. PC / 安卓 / 网页版同步更新，制作器同步升级",
+  "notes": "1. 手机端导航切换、搜索更流畅，修复搜索卡住不出结果\n2. 修复同名书旧缓存干扰与搜索结果渲染错位\n3. 内置下载提速：安卓多线程分段下载，PC 自动测速选线\n4. 书源制作器 v1.0.1 支持自动生成分类规则，完善 ixdzs8.com\n5. 通用 Legado 解析增强，修复检测日志中一批不适配书源",
   "size": "15.5 MB",
-  "apkSize": 16229094,
-  "pubDate": "2026-12-31",
+  "apkSize": 16232975,
+  "pubDate": "2027-01-01",
   "url": "https://4mbfbmqms6xmr.doubao.link/app/app_17kn55ddq9c",
   "apk": "https://github.com/xiaohai0661/xiaohai-read/releases/latest/download/xiaohai-read.apk",
   "exe": "https://github.com/xiaohai0661/xiaohai-read/releases/latest/download/xiaohai-read-setup.exe",
